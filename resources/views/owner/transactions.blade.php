@@ -67,7 +67,7 @@
         </div>
         <div class="border-start ps-4" style="border-color: rgba(255,255,255,0.08) !important;">
             <span style="color: #8892b0; font-size: 0.82rem;">Total Transaksi:</span>
-            <h4 class="fw-bold mb-0 text-white">{{ number_format($totalTransactionsCount) }} Trx</h4>
+            <h4 class="fw-bold mb-0 text-white">{{ number_format($totalTransactionsCount) }} Transaksi</h4>
         </div>
     </div>
 
